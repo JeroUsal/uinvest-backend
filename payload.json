@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "fecha": "2025-06-09",
+      "titulo": "REM mayo 2025: inflación 2,1% y PBI +5,2% para 2025",
+      "moneda": "ARS",
+      "rentabilidad_12m": null,
+      "fondo": "Macro Argentina",
+      "gestora": "BCRA / REM",
+      "contenido": "Según el REM de mayo, la inflación mensual estimada para mayo es 2,1%...",
+      "tags": ["macro", "REM", "Argentina"],
+      "fuente_url": "https://docs.google.com/..."
+    }
+  ]
+}
